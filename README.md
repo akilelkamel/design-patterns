@@ -20,10 +20,10 @@ Ressources du cours de patrons de conception : supports de cours, diapositives, 
 
 ## Travaux pratiques
 
-- [TP 1: Singleton](TPs/TP01.pdf) [Solution](TPs/TP01-Solution.md)
-- [TP 2: Factory Method](TPs/TP02.pdf)[Solution](TPs/TP02-Solution/)
+- [TP 1: Singleton](TPs/TP01.pdf)  [Solution](TPs/TP01-Solution.md)
+- [TP 2: Factory Method](TPs/TP02.pdf)  [Solution](TPs/TP02-Solution/)
 - TP 3: Abstract Factory
-- [TP 4: Adapter](TPs/TP04.pdf)[Solution](TPs/TP04-Solution/)
+- [TP 4: Adapter](TPs/TP04.pdf)  [Solution](TPs/TP04-Solution/)
 - TP 5: Decorator
 - TP 6: Observer
 - TP 7: Command
