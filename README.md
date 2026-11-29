@@ -1,4 +1,4 @@
-# Analyse de données
+# Patrons de conception
 
 Ressources du cours de patrons de conception : supports de cours, diapositives, travaux pratiques et exercices.
 
