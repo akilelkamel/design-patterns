@@ -2,9 +2,8 @@
 
 Ressources du cours de patrons de conception : supports de cours, diapositives, travaux pratiques et exercices.
 
-[!WARNING]
 
-### Compte Rendu de TP5.
+### ⚠️ Compte Rendu de TP5.
 Il est demande de resoudre les exercices de [TP5](TPs/TP05.pdf) et les envoyer sous forme d'un compte rendu via [ce lien](https://forms.gle/MZ8n5y97jtp2r11m8).
 
 ## Contenu
