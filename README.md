@@ -6,6 +6,9 @@ Ressources du cours de patrons de conception : supports de cours, diapositives, 
 ### ⚠️ Compte Rendu de TP5.
 Il est demande de resoudre les exercices de [TP5](TPs/TP05.pdf) et les envoyer sous forme d'un compte rendu via [ce lien](https://forms.gle/MZ8n5y97jtp2r11m8).
 
+Deadline: 13/12/2026.
+
+
 ## Contenu
 
 - [Chapitre 1: Introduction et bases de la conception et programmation orientées objet](slides/chapter1.pdf)
