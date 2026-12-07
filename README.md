@@ -36,6 +36,11 @@ Il est demande de resoudre les exercices de [TP5](TPs/TP05.pdf) et les envoyer s
 
 - [Forme géométriques](exemples/formes-geometriques/Main.java)
 
+### Chapitre 3:
+
+- Singleton: [Logistics Example](exemples/singleton)
+- Foctory Method: [Logistics Example](exemples/factorymethod)
+
 ### Chapitre 5:
 
 - Observer: [Weather Station Example](exemples/observer)
