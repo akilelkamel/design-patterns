@@ -38,7 +38,7 @@ Il est demande de resoudre les exercices de [TP5](TPs/TP05.pdf) et les envoyer s
 
 ### Chapitre 3:
 
-- Singleton: [Logistics Example](exemples/singleton)
+- Singleton: [Inheritance and ChocolateBoiler Examples](exemples/singleton)
 - Foctory Method: [Logistics Example](exemples/factorymethod)
 
 ### Chapitre 5:
