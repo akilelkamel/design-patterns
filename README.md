@@ -2,6 +2,10 @@
 
 Ressources du cours de patrons de conception : supports de cours, diapositives, travaux pratiques et exercices.
 
+[!WARNING]
+
+### Compte Rendu de TP5.
+Il est demande de resoudre les exercices de [TP5](TPs/TP05.pdf) et les envoyer sous forme d'un compte rendu via [ce lien](https://forms.gle/MZ8n5y97jtp2r11m8).
 
 ## Contenu
 
@@ -14,8 +18,7 @@ Ressources du cours de patrons de conception : supports de cours, diapositives, 
     - Partie 3: 
         
 - [Chapitre 4: Les patrons de conception structurels](slides/chapter4.pdf)
-- Chapitre 5: Les patrons de conception comportementaux
-
+- [Chapitre 5: Les patrons de conception comportementaux](slides/chapter5.pdf)
 
 
 ## Travaux pratiques
@@ -24,9 +27,9 @@ Ressources du cours de patrons de conception : supports de cours, diapositives, 
 - [TP 2: Factory Method](TPs/TP02.pdf)  [Solution](TPs/TP02-Solution/)
 - TP 3: Abstract Factory
 - [TP 4: Adapter](TPs/TP04.pdf)  [Solution](TPs/TP04-Solution/)
-- TP 5: Decorator
-- TP 6: Observer
-- TP 7: Command
+- [TP 5: Decorator](TPs/TP05.pdf)  Solution
+- [TP 6: Observer](TPs/TP06.pdf)  Solution
+- [TP 7: Command](TPs/TP07.pdf)  Solution
 
 ## Exemples du cours
 
@@ -34,4 +37,6 @@ Ressources du cours de patrons de conception : supports de cours, diapositives, 
 
 - [Forme géométriques](exemples/formes-geometriques/Main.java)
 
-### Chapitre 3:
+### Chapitre 5:
+
+- Observer: [Weather Station Example](exemples/observer)
